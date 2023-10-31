@@ -1,0 +1,1 @@
+[How to run program](https://github.com/Jirka135/instagramhelper/wiki/How-to-run-program)
